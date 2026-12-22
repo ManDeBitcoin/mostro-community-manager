@@ -1,12 +1,12 @@
 {
   "manager": "0.1.0",
   "mostro": {
-    "version": "0.20.2",
-    "tag": "v0.20.2",
+    "version": "0.20.5",
+    "tag": "v0.20.5",
     "repository": "https://github.com/MostroP2P/mostro",
-    "integration_status": "signatures-and-checksums-verified-2026-11-10",
-    "linux_amd64_sha256": "2d11a6940dd2d76742a903dbe7cfe82325421fdef016721fecf28f54e1d4773d",
-    "linux_arm64_sha256": "bbc62158db39aec5b14f3ea83965394a505e2e09a3bda91714076f9ad585b048"
+    "integration_status": "signatures-and-checksums-verified-2026-12-22",
+    "linux_amd64_sha256": "36812dddaf9e257a88b806385e36016e08169357ccfdcb2c901de85a778b1047",
+    "linux_arm64_sha256": "212ea05cf24edda83d6eec5e5f3f1a9331f19327080cfa3558fee5fd1fd0e269"
   },
   "mostro_app_minimum_compatible": null,
   "watchdog": null,
